@@ -1,0 +1,3 @@
+optimizer,final_loss,final_grad_fro,final_param_error
+adamw,3.54895908e-03,2.96488032e-03,4.17042018e+00
+muon,3.85454961e-03,3.09894760e-03,4.48405195e+00
